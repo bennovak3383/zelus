@@ -1,3 +1,9 @@
+# Zelus update: optional blue look (branch only, Dec 24, 2026)
+
+- Settings has a new "Look" choice: Dark grey (as now) or Deep blue. Dark grey stays the default.
+- New check for the record badge fix: `node tests/pr-badge.mjs`.
+- Offline cache is zelus-v5.
+
 # Zelus update: new look and a smoother workout screen (Nov 25, 2026)
 
 ## New look
